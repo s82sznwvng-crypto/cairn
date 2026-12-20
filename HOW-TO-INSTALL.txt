@@ -1,0 +1,7 @@
+Cairn for iPhone
+================
+These files must be put online once, at an https address (for example free GitHub Pages).
+Upload all of them together: index.html, sw.js, manifest.webmanifest, icon-180.png, icon-192.png, icon-512.png.
+Then on the iPhone: open the address in Safari, tap Share, then Add to Home Screen, then Add.
+After the first open, Cairn works offline. Your plans and photos are stored only on the phone.
+To move data between Mac and iPhone: Settings, Export backup, then on the other device Settings, Restore from backup.
